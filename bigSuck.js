@@ -3,7 +3,7 @@ var canPopup = true;
 export function setupBigSuck() {
   OBR.popover.open({
     id: "coinflip.event.heads",
-    url: "./flip_heads",
+    url: "/coinflip-owlbear/flip_heads",
     height: 0,
     width: 0,
     anchorOrigin: {horizontal: "LEFT", vertical: "BOTTOM"},
@@ -13,7 +13,7 @@ export function setupBigSuck() {
   });
   OBR.popover.open({
     id: "coinflip.event.tails",
-    url: "./flip_tails",
+    url: "/coinflip-owlbear/flip_tails",
     height: 0,
     width: 0,
     anchorOrigin: {horizontal: "LEFT", vertical: "BOTTOM"},
