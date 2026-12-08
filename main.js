@@ -47,6 +47,7 @@ OBR.onReady(() => {
       return;
     }
     */
+   console.log("dude i think i am");
     if (Math.random() > 0.5) {
       OBR.broadcast.sendMessage("coinflip.event", "heads", { destination: "ALL"});
     } else {
