@@ -1,6 +1,5 @@
 import "./style.css";
 import OBR from "@owlbear-rodeo/sdk";
-import { setupContextMenu } from "./contextMenu";
 import { setupBigSuck } from "./bigSuck";
 
 document.querySelector("#app").innerHTML = `
