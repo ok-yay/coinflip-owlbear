@@ -1,11 +1,11 @@
 {
   "name": "Coinflip",
-  "version": "1.0.0",
+  "version": "0.5.1",
   "manifest_version": 1,
   "action": {
     "title": "Coinflip",
     "icon": "/icon.svg",
-    "popover": "/",
+    "popover": "/coinflip-owlbear/",
     "height": 50,
     "width": 200
   }
