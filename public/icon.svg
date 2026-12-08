@@ -1,3 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24">
-  <circle cx="12" cy="12" r="9" fill="none" fill-rule="evenodd" stroke="#000" stroke-width="2" />
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="24" height="24">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+	stroke: #000;
+        stroke-miterlimit: 10;
+        stroke-width: 7px;
+      }
+    </style>
+  </defs>
+  <circle class="cls-1" cx="75.87" cy="75.84" r="34.45"/>
+  <circle class="cls-1" cx="102.33" cy="105.64" r="23.42"/>
+  <line class="cls-1" x1="68.04" y1="42.28" x2="64.06" y2="14.94"/>
+  <line class="cls-1" x1="41.49" y1="78.1" x2="18.25" y2="81.49"/>
+  <line class="cls-1" x1="54.25" y1="49.02" x2="36.29" y2="23.08"/>
+  <line class="cls-1" x1="44.51" y1="61.55" x2="18.25" y2="50.32"/>
 </svg>
