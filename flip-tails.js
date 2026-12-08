@@ -5,10 +5,10 @@ import OBR from "@owlbear-rodeo/sdk";
 document.querySelector("#flip_tails").innerHTML = `
   <div>
     <video muted width="248" id="coinflip_tails" preload="auto">
-      <source src="/coinflip-webms/tails.webm" type="video/webm" />
+      <source src="./coinflip-webms/tails.webm" type="video/webm" />
     </video>
     <audio id="coinflip_audio">
-      <source src="/coinflip-audio/coinflip.wav" type="audio/wav">
+      <source src="./coinflip-audio/coinflip.wav" type="audio/wav">
     </audio>
   </div>
 `;
