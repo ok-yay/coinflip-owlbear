@@ -28,7 +28,6 @@ OBR.onReady(() => {
       audio.currentTime = 0;
       audio.play();
       suffering = Date.now();
-      console.log("truly baffling");
     }
   });
 });

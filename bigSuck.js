@@ -1,7 +1,6 @@
 import OBR from "@owlbear-rodeo/sdk";
 var canPopup = true;
 export function setupBigSuck() {
-  console.log("so it has popped up");
   OBR.popover.open({
     id: "coinflip.event.heads",
     url: "/coinflip-owlbear/flip-heads",

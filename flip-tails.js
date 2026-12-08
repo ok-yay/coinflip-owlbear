@@ -28,8 +28,6 @@ OBR.onReady(() => {video.play();
       audio.currentTime = 0;
       audio.play();
       suffering = Date.now();
-      console.log("baffling");
-
     }
   });
 });
@@ -38,7 +36,6 @@ video.addEventListener('ended', () => {
   // abhorent
   if (Date.now()-suffering < 1000) {
     video.play();
-    console.log("Ended early; replaying.");
     return;
   }
   video.hidden = true;
